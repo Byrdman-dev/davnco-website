@@ -191,6 +191,15 @@ button{ font-family: inherit; cursor: pointer; }
 .grid{ display:grid; gap:1.5rem; margin-top:2.5rem; }
 .services-grid{ grid-template-columns: repeat(auto-fit, minmax(340px,1fr)); }
 .services-group + .services-group{ margin-top:4rem; }
+.services-category + .services-category{ margin-top:5rem; padding-top:4rem; border-top:1px solid var(--border); }
+.services-category-tag{
+  display:block; font-family: var(--font-head); font-size: clamp(1.9rem, 3.6vw, 2.7rem); font-weight:700;
+  line-height:1.15; letter-spacing:-0.02em; color: var(--text-primary); margin-bottom:1.5rem;
+}
+.services-category-tag--small{
+  font-family: var(--font-body); text-transform:uppercase; letter-spacing:.12em; font-size:.85rem;
+  font-weight:700; line-height:normal; color: var(--violet-soft);
+}
 
 .services-note{ margin-top:2rem; }
 .services-note h4{ font-family: var(--font-head); margin:0 0 .4rem; font-size:1rem; }
@@ -339,6 +348,16 @@ button{ font-family: inherit; cursor: pointer; }
 .process-num{ font-family: var(--font-head); font-size:1.6rem; font-weight:700; color: var(--violet-soft); }
 .process-step h3{ margin:.4rem 0 .4rem; }
 .process-step p{ font-size:.88rem; margin:0; }
+
+.oversight-grid{ grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); }
+.oversight-grid .card h3{ margin:0 0 .9rem; font-size:1.05rem; }
+.check-list{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:.7rem; }
+.check-list li{
+  font-size:.88rem; line-height:1.5; padding-left:1.1rem; position:relative; color: var(--text-secondary);
+}
+.check-list li::before{
+  content:"+"; position:absolute; left:0; color: var(--violet-soft); font-weight:700;
+}
 
 /* ===================== About ===================== */
 .about-grid{ display:grid; grid-template-columns: 1.1fr .9fr; gap:3rem; align-items:start; }
