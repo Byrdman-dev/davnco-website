@@ -211,6 +211,7 @@ button{ font-family: inherit; cursor: pointer; }
   border:1px solid var(--border); margin-bottom:1rem;
 }
 .card-icon svg{ width:24px; height:24px; color: var(--violet-soft); }
+.card-icon img{ width:100%; height:100%; object-fit:contain; border-radius:inherit; }
 .card h3{ margin-bottom:.5rem; }
 .card p{ font-size:.92rem; margin:0; }
 .services-grid .card p{ font-size:1rem; }
@@ -231,6 +232,8 @@ button{ font-family: inherit; cursor: pointer; }
   display:flex; align-items:flex-start; gap:1.25rem; text-decoration:none;
 }
 .project-card .card-icon{ margin-bottom:0; flex-shrink:0; }
+.project-card-icons{ display:flex; flex-direction:column; gap:.5rem; flex-shrink:0; }
+.project-card-icons .card-icon{ margin-bottom:0; }
 .project-card-body{ flex:1; min-width:0; }
 .project-card-body h3{ margin:.7rem 0 .5rem; }
 .project-card-body p{ font-size:.92rem; margin:0 0 .9rem; }
