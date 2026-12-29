@@ -227,6 +227,7 @@ button{ font-family: inherit; cursor: pointer; }
 .card-price{ margin-top:1rem; padding-top:1rem; border-top:1px solid var(--border); }
 .price-main{ display:block; font-weight:700; color: var(--text-primary); font-size:1.2rem; }
 .price-sub{ display:block; font-size:1rem; color: var(--text-primary); margin-top:.2rem; }
+.price-sub-accent{ color: var(--violet-soft); }
 
 .founding-offer-note{
   margin-top:.75rem; font-size:1.05rem; font-weight:600; color: var(--violet-soft);
